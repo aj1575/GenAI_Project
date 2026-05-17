@@ -1,0 +1,39 @@
+{
+  "project_root": "c:\\Users\\sujith\\Desktop\\GenAi project",
+  "fresh_output_dir": "c:\\Users\\sujith\\Desktop\\GenAi project\\outputs_complete_all_components_fresh",
+  "max_eval_docs": null,
+  "evaluation_mode": "unique_text_per_doc",
+  "fuzzy_threshold": 85,
+  "models_configured": {
+    "llama31_8b": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+  },
+  "strategies": [
+    "html_span",
+    "few_shot",
+    "guideline_fixed",
+    "cot_fixed"
+  ],
+  "train_records": 10654,
+  "test_eval_records": 5915,
+  "prediction_maps": [
+    "llama31_8b__html_span",
+    "llama31_8b__few_shot",
+    "llama31_8b__guideline_fixed",
+    "llama31_8b__cot_fixed",
+    "bert_fresh",
+    "llama31_8b_qlora__finetuned"
+  ],
+  "no_old_checkpoints_used": true,
+  "cache_resume_enabled": true,
+  "guideline_cot_fix": "decoupled candidate discovery/retrieval from final formatting",
+  "bio_clinical_bert_enabled": true,
+  "bio_clinical_bert_model_id": "emilyalsentzer/Bio_ClinicalBERT",
+  "bio_clinical_bert_epochs": 15,
+  "bio_clinical_bert_sliding_window": true,
+  "qlora_training_enabled": true,
+  "qlora_eval_enabled": true,
+  "qlora_adapter_dir": "c:\\Users\\sujith\\Desktop\\GenAi project\\outputs_complete_all_components_fresh\\qlora_llama31_8b_adapter",
+  "qlora_epochs": 3,
+  "ground_truth_source": "test_pool.json entities field",
+  "ncbi_robustness_enabled": true
+}

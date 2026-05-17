@@ -1,0 +1,9 @@
+strategy_key,model,strategy,match,precision,recall,f1,tp,pred,gold
+ncbi100_fast_llama31_8b__html_span,ncbi100_fast_llama31_8b,html_span,exact,0.0,0.0,0.0,0,0,123
+ncbi100_fast_llama31_8b__html_span,ncbi100_fast_llama31_8b,html_span,fuzzy,0.0,0.0,0.0,0,0,123
+ncbi100_fast_llama31_8b__few_shot,ncbi100_fast_llama31_8b,few_shot,exact,0.0625,0.056910569105691054,0.05957446808510638,7,112,123
+ncbi100_fast_llama31_8b__few_shot,ncbi100_fast_llama31_8b,few_shot,fuzzy,0.08035714285714286,0.07317073170731707,0.07659574468085106,9,112,123
+ncbi100_fast_llama31_8b_qlora__finetuned,ncbi100_fast_llama31_8b_qlora,finetuned,exact,0.08934707903780069,0.42276422764227645,0.14751773049645392,52,582,123
+ncbi100_fast_llama31_8b_qlora__finetuned,ncbi100_fast_llama31_8b_qlora,finetuned,fuzzy,0.2027491408934708,0.959349593495935,0.3347517730496454,118,582,123
+ncbi100_fast_bert__fresh,ncbi100_fast_bert,fresh,exact,0.2608695652173913,0.24390243902439024,0.2521008403361344,30,115,123
+ncbi100_fast_bert__fresh,ncbi100_fast_bert,fresh,fuzzy,0.7913043478260869,0.7398373983739838,0.7647058823529412,91,115,123

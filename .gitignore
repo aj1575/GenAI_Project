@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+clinical_ner_env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.token
+
+# Generated at runtime (large)
+outputs/cache/
+outputs/predictions/
+outputs/rag_index*/
+outputs/**/checkpoint-*/
+outputs/**/*_workdir/
+outputs/**/bert_fresh_final_model/
+outputs/**/qlora_llama31_8b_adapter/
+*.safetensors
+adapter_model.*
+
+# Optional raw corpora (regenerate splits from notebook if needed)
+parsed_records.json
+bc5cdr_records.json

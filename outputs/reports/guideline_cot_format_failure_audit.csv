@@ -1,0 +1,3 @@
+strategy_key,cache_found,docs_with_gold,parsed_empty_with_gold,parsed_empty_rate,raw_empty,avg_pred_count
+llama31_8b__guideline_fixed,True,4190,2835,0.6766109785202864,1,1.0004773269689737
+llama31_8b__cot_fixed,True,4190,3844,0.9174224343675418,0,0.2749403341288783
